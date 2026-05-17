@@ -1,0 +1,12 @@
+torch
+transformers
+accelerate
+bitsandbytes
+qwen-vl-utils
+pymupdf
+pillow
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
